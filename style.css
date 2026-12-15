@@ -1,0 +1,199 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+:root {
+    --navy: #193253;
+    --navy2: #29496D;
+    --orange: #E8873E;
+    --orange-dark: #D66E29;
+    --bg: #F4F6F9;
+    --white: #FFFFFF;
+    --text: #34445A;
+    --muted: #7B8797;
+    --border: #E5EAF0;
+}
+
+/* APP BACKGROUND */
+.stApp {
+    background: var(--bg);
+    font-family: 'Inter', sans-serif;
+    color: var(--text);
+}
+
+/* MAIN CONTENT */
+.block-container {
+    max-width: 1050px;
+    padding-top: 3rem;
+    padding-bottom: 4rem;
+}
+
+/* HEADINGS */
+h1 {
+    color: var(--navy) !important;
+    font-size: 2.65rem !important;
+    font-weight: 800 !important;
+    letter-spacing: -1.5px;
+}
+
+h2 {
+    color: var(--navy) !important;
+    font-size: 1.65rem !important;
+    font-weight: 750 !important;
+}
+
+h3 {
+    color: var(--navy2) !important;
+    font-weight: 700 !important;
+}
+
+p {
+    color: var(--text);
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+/* LABELS */
+.stTextInput label,
+.stSelectbox label,
+.stRadio label {
+    color: var(--navy) !important;
+    font-weight: 600 !important;
+    font-size: 14px !important;
+}
+
+/* TEXT INPUT */
+.stTextInput input {
+    background: white !important;
+    border: 1px solid var(--border) !important;
+    border-radius: 11px !important;
+    min-height: 45px;
+    padding: 10px 14px !important;
+    color: var(--navy) !important;
+    transition: 0.25s ease;
+}
+
+.stTextInput input:focus {
+    border-color: var(--orange) !important;
+    box-shadow: 0 0 0 3px rgba(232,135,62,0.12) !important;
+}
+
+/* SELECT BOX */
+.stSelectbox div[data-baseweb="select"] > div {
+    background: white !important;
+    border: 1px solid var(--border) !important;
+    border-radius: 11px !important;
+    min-height: 45px;
+}
+
+/* BUTTONS */
+.stButton button,
+.stDownloadButton button {
+    background: linear-gradient(135deg, #E8873E, #F2A45F) !important;
+    color: white !important;
+    border: none !important;
+    border-radius: 11px !important;
+    min-height: 46px;
+    padding: 0.7rem 1.5rem !important;
+    font-size: 14px !important;
+    font-weight: 700 !important;
+    box-shadow: 0 5px 12px rgba(232,135,62,0.16);
+    transition: all 0.25s ease !important;
+}
+
+.stButton button:hover,
+.stDownloadButton button:hover {
+    background: linear-gradient(135deg, #D66E29, #E8873E) !important;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 18px rgba(232,135,62,0.25);
+}
+
+/* INFO BOX */
+[data-testid="stAlert"] {
+    background: #EAF0F7;
+    border: 1px solid #DCE5F0;
+    border-radius: 12px;
+    padding: 15px 18px;
+}
+
+/* RADIO OPTIONS */
+.stRadio > div {
+    gap: 12px;
+}
+
+.stRadio [role="radiogroup"] label {
+    background: #F8FAFC;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 10px 14px;
+    transition: 0.2s ease;
+}
+
+.stRadio [role="radiogroup"] label:hover {
+    background: #EDF3FA;
+    border-color: #AABDD3;
+}
+
+/* METRIC CARDS */
+[data-testid="stMetric"] {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 15px;
+    padding: 22px;
+    box-shadow: 0 4px 15px rgba(25,50,83,0.04);
+}
+
+[data-testid="stMetricLabel"] {
+    color: var(--muted) !important;
+    font-weight: 600 !important;
+}
+
+[data-testid="stMetricValue"] {
+    color: var(--navy) !important;
+    font-weight: 800 !important;
+}
+
+/* CONTAINER CARDS */
+[data-testid="stVerticalBlockBorderWrapper"] {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 20px;
+    box-shadow: 0 5px 20px rgba(25,50,83,0.04);
+}
+
+/* DIVIDERS */
+hr {
+    border-color: var(--border);
+}
+
+/* DOWNLOAD */
+.stDownloadButton button {
+    width: 100%;
+}
+
+/* ANIMATIONS */
+.stApp {
+    animation: appear 0.5s ease;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .block-container {
+        padding: 1.2rem;
+    }
+
+    h1 {
+        font-size: 2rem !important;
+    }
+}
